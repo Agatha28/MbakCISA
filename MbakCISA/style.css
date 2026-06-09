@@ -1,0 +1,639 @@
+:root{
+    --primary:#3b0088;
+    --secondary:#880081;
+    --accent:#d3ad7f;
+    --yellow:#fbff00;
+    --pink:#ff0062;
+    --white:#ffffff;
+    --border:.1rem solid rgba(255,255,255,.3);
+}
+
+/* ================= RESET ================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    text-decoration:none;
+    outline:none;
+    border:none;
+    font-family:'Roboto', sans-serif;
+    transition:.2s linear;
+}
+
+html{
+    font-size:62.5%;
+    scroll-behavior:smooth;
+    overflow-x:hidden;
+}
+
+body{
+    background:var(--primary);
+    
+}
+
+section{
+    padding:2rem 7%;
+}
+
+/* ================= HEADING ================= */
+.heading{
+    text-align:center;
+    color:var(--white);
+    text-transform:uppercase;
+    font-size:4rem;
+    margin-bottom:4rem;
+}
+
+.heading span{
+    color:var(--white);
+}
+
+/* ================= BUTTON ================= */
+.btn{
+    display:inline-block;
+    margin-top:1rem;
+    padding:1rem 3rem;
+    background:var(--accent);
+    color:var(--white);
+    font-size:1.6rem;
+    border-radius:.5rem;
+}
+
+.btn:hover{
+    opacity:.9;
+}
+
+/* ================= HEADER ================= */
+.header{
+    position:fixed;
+    top:0;
+    left:0;
+    right:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1.5rem 8%;
+    background:#0080ff;
+    border-bottom:var(--border);
+    z-index:1000;
+}
+
+.header .logo img{
+    height:7rem;
+}
+
+.header .navbar a{
+    margin-left:2rem;
+    font-size:1.8rem;
+    color:var(--yellow);
+}
+
+.header .navbar a:hover{
+    color:var(--pink);
+}
+
+#menu-btn{
+    display:none;
+}
+
+/* ================= HOME ================= */
+.home{
+    display:flex;
+    align-items:center;
+    min-height:100vh;
+    padding:0 8%;
+    margin-top:8rem;
+    background:url("images/bcs1.png") no-repeat center;
+    background-size:cover;
+}
+
+.home .content{
+    max-width:60rem;
+}
+
+.home .content h1{
+    font-size:4rem;
+    color:var(--white);
+}
+
+.home .content h3{
+    font-size:3rem;
+    color:var(--white);
+}
+
+.home .content p{
+    font-size:1.8rem;
+    color:#f5f5f5;
+    line-height:1.8;
+}
+
+/* ================= ABOUT ================= */
+.about .row{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:2rem;
+}
+
+.about .image,
+.about .content{
+    flex:1 1 45rem;
+}
+
+.about .image img{
+    width:100%;
+    border-radius:10px;
+}
+
+.about .content h3{
+    font-size:3rem;
+    color:var(--yellow);
+}
+
+.about .content p{
+    font-size:1.6rem;
+    color:var(--white);
+    line-height:1.8;
+}
+
+.pink{ color:var(--pink); }
+.yellow{ color:var(--yellow); }
+
+/* ================= INFO CARD ================= */
+.container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:50px;
+}
+
+.box{
+    width:300px;
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    transition:.4s;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center; /* ini yang bikin isi ketengah */
+    text-align:center;   /* teks juga ikut center */
+    padding-bottom:20px;
+}
+
+.box .btn{
+    display:inline-block;
+    margin:15px auto 0;
+}
+
+.box:hover{
+    transform:translateY(-10px);
+}
+
+.box img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.box h3{
+    font-size:1.4rem;
+    margin:15px;
+    color:#333;
+}
+
+/* ================= SERVICES ================= */
+.services{
+    padding:80px 10%;
+    background:var(--primary);
+}
+
+.services-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.service-box{
+    width:320px;
+    background:#fff;
+    padding:35px 25px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    transition:.4s;
+}
+
+.service-box:hover{
+    transform:translateY(-12px);
+}
+
+.services .icon{
+    width:90px;
+    height:90px;
+    font-size:3.5rem;
+    color:#ff5722;
+    background:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    margin-bottom:15px;
+}
+
+.service-box h3{
+    font-size:2rem;
+    margin-bottom:12px;
+    font-weight:700;
+}
+
+.service-box p{
+    font-size:1.5rem;
+    color:#666;
+    line-height:1.8;
+}
+
+.service-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px 22px;
+    background:#ff5722;
+    color:#fff;
+    border-radius:30px;
+}
+
+/* ================= TESTIMONIAL ================= */
+.testimonials{
+    padding:80px 10%;
+    background:var(--primary);
+}
+
+.testimonial-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.testimonial-box{
+    width:300px;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    transition:.3s;
+}
+
+.testimonial-box h3{
+    font-size:2.2rem;   /* sebelumnya kecil, sekarang lebih tegas */
+    margin-bottom:10px;
+    font-weight:700;
+    color:#333;
+}
+
+.testimonial-box p{
+    font-size:1.6rem;   /* ini inti yang bikin teks lebih kebaca */
+    color:#666;
+    line-height:1.8;
+}
+
+.testimonial-box:hover{
+    transform:translateY(-10px) scale(1.03);
+}
+
+.testimonials .icon{
+    width:90px;
+    height:90px;
+    font-size:3.5rem;
+    color:#ff5722;
+    background:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.15);
+    margin-bottom:15px;
+}
+
+/* ================= CONTACT ================= */
+.contact{
+    padding:80px 10%;
+    background:var(--primary);
+}
+
+.contact-container{
+    display:flex;
+    flex-wrap:wrap;
+    gap:30px;
+    justify-content:center;
+    align-items:stretch;
+}
+
+.contact-map{
+    flex:1;
+    min-width:300px;
+}
+
+.contact-map iframe{
+    width:100%;
+    border-radius:20px;
+}
+
+.contact-info{
+    flex:1;
+    min-width:300px;
+    background:#fff;
+    padding:30px;
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact-item{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    font-size:1.5rem;
+    color:#555;
+}
+
+.contact .icon{
+    width:45px;
+    height:45px;
+    font-size:2rem;
+    background:#fff;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-buttons{
+    display:flex;
+    gap:15px;
+    margin-top:10px;
+}
+
+.contact-btn{
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:12px 20px;
+    background:#1e88e5;
+    color:#fff;
+    border-radius:30px;
+    transition:.3s;
+    text-align:center;
+}
+
+.contact-btn:hover{
+    transform:scale(1.05);
+    background:#1565c0;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    background:#3b0088;
+    width:100%;
+    padding:60px 0 0; /* biar lebih clean full */
+    display:flex;
+    flex-direction:column;
+    align-items:center; /* ini bikin semua ke tengah */
+}
+
+/* isi footer tetap di sini */
+.footer-container{
+    width:90%;
+    max-width:1200px;
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:40px;
+    text-align:center; /* teks rata tengah */
+    justify-items:center;
+}
+
+.footer-bottom{
+    width:100%;
+    background:#0080ff;
+    border-top:2px solid #1565c0;
+    color:#fff;
+
+    text-align:center;
+    padding:20px 10px;
+    margin-top:40px;
+}
+
+.footer-box{
+    max-width:300px;
+    display:flex;
+    flex-direction:column;
+}
+
+.footer-box h3{
+    color:#ff5722;
+    font-size:2.2rem; /* 🔥 diperbesar */
+    margin-bottom:15px;
+}
+
+.footer-bottom p {
+    font-size: 1.6rem; /* Besar tapi tetap proporsional */
+    color: #fff;
+}
+.footer-box p,
+.footer-box a{
+    display:block;
+    margin:8px 0;
+    font-size:1.6rem;
+    color:#ccc;
+}
+.footer-box a:hover{
+    color:#ff5722;
+    transform:translateX(5px);
+}
+
+.copyright{
+    width:100%;
+    background:#0080ff;
+    color:#fff;
+    font-size:1.3rem;
+
+    text-align:center;
+
+    padding:20px 10px;
+    margin-top:40px;
+
+    border-top:2px solid #1565c0;
+
+    /* penting biar full layar */
+    position:relative;
+    left:0;
+}
+
+.pink{ color:var(--pink); }
+.yellow{ color:var(--yellow); }
+
+
+@media (max-width: 992px){
+
+    html{
+        font-size:58%;
+    }
+
+    .header{
+        padding:1.5rem 5%;
+    }
+
+
+    .home{
+        padding:0 5%;
+        text-align:center;
+        justify-content:center;
+    }
+
+    .home .content{
+        max-width:100%;
+    }
+
+    .container,
+    .services-container,
+    .testimonial-container,
+    .contact-container{
+        gap:20px;
+    }
+
+    .box,
+    .service-box,
+    .testimonial-box{
+        width:45%;
+    }
+
+     .footer-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+     .footer-bottom p {
+        font-size: 1.8rem;
+    }
+}
+
+@media (max-width: 768px){
+
+    html{
+        font-size:55%;
+    }
+
+    #menu-btn{
+        display:block;
+        font-size:2.5rem;
+        color:#fff;
+        cursor:pointer;
+    }
+
+    .header .navbar{
+        position:absolute;
+        top:100%;
+        left:0;
+        right:0;
+        background:#0080ff;
+        display:none;
+        flex-direction:column;
+        padding:1rem 0;
+    }
+
+    .header .navbar.active{
+        display:flex;
+    }
+
+    .header .navbar a{
+        margin:1rem 0;
+        text-align:center;
+        font-size:2rem;
+    }
+
+    .home{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .home .content h1{
+        font-size:3rem;
+    }
+
+    .home .content h3{
+        font-size:2.2rem;
+    }
+
+    .box,
+    .service-box,
+    .testimonial-box{
+        width:100%;
+    }
+
+    .contact-container{
+        flex-direction:column;
+    }
+}
+
+@media (max-width: 480px){
+
+    html{
+        font-size:50%;
+    }
+
+    .heading{
+        font-size:3rem;
+    }
+
+    .btn{
+        
+        text-align:center;
+    }
+
+    .header .logo img{
+        height:5rem;
+    }
+
+    .home{
+        min-height:80vh;
+        padding:0 3%;
+    }
+
+    .box img{
+        height:180px;
+    }
+
+     .box .btn {
+        width: auto;          /* jangan 100%, biar proporsional */
+        padding: 1rem 2rem;   /* sesuaikan padding agar muat kotak */
+        font-size: 1.6rem;    /* ukuran tetap nyaman dibaca */
+    }
+
+    .footer-container{
+        flex-direction:column;
+        text-align:center;
+        grid-template-columns: 1fr;
+    }
+
+    .contact-btn{
+        flex-direction:column;
+    }
+}
+
+
+
+ 
